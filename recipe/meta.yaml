@@ -3,7 +3,7 @@
 
 package:
   name: r-ctrdata
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: dddb016daa51205320654341ca07de70846ba1680b941fdc10114ab765cc71a5
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
